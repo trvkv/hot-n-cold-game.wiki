@@ -57,6 +57,17 @@ wybrać do **3** przedmiotów dodatkowych z dowolnej grupy przedmiotów. Przedmi
 grupy *mogą być* wybierane kilkukrotnie. Gracz może wybrać mniejszą ilość przedmiotów jeśli
 tylko zechce.
 
+### System ciepło-zimno
+
+Podczas właściwej rozgrywki każdy z graczy będzie mógł okresowo sprawdzić jak daleko znajduje
+się od ukrytego przedmiotu swojego przeciwnika. Dokładna lokalizacja nie będzie podawana.
+Zamiast tego na ekranie będzie wyświetlała się krótka informacja: "zimno", "ciepło", "gorąco"
+bądź "parzy" w zależności od odległości, gracza od ukrytego przedmiotu.
+
+System ten będzie musiał być zaimplementowany używając dynamicznego wyszukiwania ścieżek
+(pathfinding), żeby uniknąć sytuacji w których przedmioty znajdujące się w niewielkiej odległości,
+lecz niedostępne (np. za ścianą w innym pokoju) będą postrzegane te znajdujące się blisko.
+
 #### Grupy przedmiotów dodatkowych
 
 ##### Klucze
