@@ -108,7 +108,7 @@ i rozkładania pułapek).
 Podczas właściwej rozgrywki każdy z graczy będzie mógł okresowo sprawdzić jak daleko znajduje
 się od ukrytego przedmiotu swojego przeciwnika. Dokładna lokalizacja nie będzie podawana.
 Zamiast tego na ekranie będzie wyświetlała się krótka informacja: "zimno", "ciepło", "gorąco"
-bądź "parzy" w zależności od odległości, gracza od ukrytego przedmiotu.
+bądź "parzy" w zależności od odległości gracza od ukrytego przedmiotu.
 
 System ten będzie musiał być zaimplementowany używając dynamicznego wyszukiwania ścieżek
 (pathfinding), żeby uniknąć sytuacji w których przedmioty znajdujące się w niewielkiej odległości,
@@ -119,7 +119,11 @@ lecz niedostępne (np. za ścianą w innym pokoju) będą postrzegane te znajduj
 1. Gracz może schować przedmiot do jednego ze schowków (containers) na mapie gry.
    Kiedy gracz schowa swój przedmiot, nie będzie mógł go już wyciągnąć.
 2. Gracz może znaleźć ulubiony przedmiot przeciwnika w jednym ze schowków na mapie gry.
-   **Czy przedmiot przeciwnika będzie jedynym przedmiotem na mapie gry? Czy też będą tam losowe przedmioty?**
+
+   **Do przemyślenia:**
+   * Czy przedmiot przeciwnika będzie jedynym przedmiotem na mapie gry?
+   * Czy też będą tam losowe przedmioty?
+
 3. Schowki powinny posiadać miejsce do którego można schować przedmiot (coś na kształt ekwipunku).
 4. Gracz powinien posiadać możliwość podniesienia kilku przedmiotów (kilku kluczy oraz ulubionego
    przedmiotu przeciwnika).
