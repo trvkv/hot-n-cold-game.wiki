@@ -25,6 +25,35 @@ Eksperymantalnie:
 * sprawdzić postacie jako "billboardy 3D",
 * sprawdzić jak będą wyglądała ortagonalna kamera, która się obraca.
 
+## Gameplay loop (pętla gry)
+
+**Etap przygotowania**
+
+0. Menu gry. Gracz może wybrać: Nowa gra (idź do punktu 1), Wyjście (idź do punktu 10).
+
+1. Gra rozpoczyna się od wyboru ulubionego przedmiotu oraz nadania imienia swojej postaci.
+2. Gra czeka, aż każdy z gracz wybierze wygląd, nazwie postać oraz wybierze przedmioty dodatkowe.
+3. Mapa wczytuje się.
+
+**Etap konfiguracji**
+
+4. Pierwszy gracz rozkłada przedmioty dodatkowe po mapie.
+5. Drugi gracz rozkłada przedmioty dodatkowe po mapie.
+
+**Etap rozgrywki**
+
+6. Rozpoczyna się gra. Obu graczy chodzi wspólnie po domu, szukając ulubionych przedmiotów
+	swoich przeciwników.
+7. Wygrywa gracz, który jako pierwszy dobiegnie z ulubionym przedmiotem przeciwnika do punktu
+	startowego.
+
+**Etap zakończenia**
+
+8. Gra kończy się pokazując zwyciężcę oraz czas spędzony w rozgrywce na ekranie.
+9. Gra ładuje menu gry (idź do punktu 0).
+
+10. Wyjście z gry. Aplikacja zamyka się.
+
 ## Systemy
 
 ### System podzielonego ekranu
@@ -57,17 +86,6 @@ wybrać do **3** przedmiotów dodatkowych z dowolnej grupy przedmiotów. Przedmi
 grupy *mogą być* wybierane kilkukrotnie. Gracz może wybrać mniejszą ilość przedmiotów jeśli
 tylko zechce.
 
-### System ciepło-zimno
-
-Podczas właściwej rozgrywki każdy z graczy będzie mógł okresowo sprawdzić jak daleko znajduje
-się od ukrytego przedmiotu swojego przeciwnika. Dokładna lokalizacja nie będzie podawana.
-Zamiast tego na ekranie będzie wyświetlała się krótka informacja: "zimno", "ciepło", "gorąco"
-bądź "parzy" w zależności od odległości, gracza od ukrytego przedmiotu.
-
-System ten będzie musiał być zaimplementowany używając dynamicznego wyszukiwania ścieżek
-(pathfinding), żeby uniknąć sytuacji w których przedmioty znajdujące się w niewielkiej odległości,
-lecz niedostępne (np. za ścianą w innym pokoju) będą postrzegane te znajdujące się blisko.
-
 #### Grupy przedmiotów dodatkowych
 
 ##### Klucze
@@ -85,34 +103,16 @@ uruchamia się w przypadku, gdy zbliżającym się graczem jest jej właściciel
 Pułapek można używać również podczas samej rozgrywki (po etapie chowania przedmiotów i
 i rozkładania pułapek).
 
-### Gameplay loop (pętla gry)
+### System ciepło-zimno
 
-**Etap przygotowania**
+Podczas właściwej rozgrywki każdy z graczy będzie mógł okresowo sprawdzić jak daleko znajduje
+się od ukrytego przedmiotu swojego przeciwnika. Dokładna lokalizacja nie będzie podawana.
+Zamiast tego na ekranie będzie wyświetlała się krótka informacja: "zimno", "ciepło", "gorąco"
+bądź "parzy" w zależności od odległości, gracza od ukrytego przedmiotu.
 
-0. Menu gry. Gracz może wybrać: Nowa gra (idź do punktu 1), Wyjście (idź do punktu 10).
-
-1. Gra rozpoczyna się od wyboru ulubionego przedmiotu oraz nadania imienia swojej postaci.
-2. Gra czeka, aż każdy z gracz wybierze wygląd, nazwie postać oraz wybierze przedmioty dodatkowe.
-3. Mapa wczytuje się.
-
-**Etap konfiguracji**
-
-4. Pierwszy gracz rozkłada przedmioty dodatkowe po mapie.
-5. Drugi gracz rozkłada przedmioty dodatkowe po mapie.
-
-**Etap rozgrywki**
-
-6. Rozpoczyna się gra. Obu graczy chodzi wspólnie po domu, szukając ulubionych przedmiotów
-	swoich przeciwników.
-7. Wygrywa gracz, który jako pierwszy dobiegnie z ulubionym przedmiotem przeciwnika do punktu
-	startowego.
-
-**Etap zakończenia**
-
-8. Gra kończy się pokazując zwyciężcę oraz czas spędzony w rozgrywce na ekranie.
-9. Gra ładuje menu gry (idź do punktu 0).
-
-10. Wyjście z gry. Aplikacja zamyka się.
+System ten będzie musiał być zaimplementowany używając dynamicznego wyszukiwania ścieżek
+(pathfinding), żeby uniknąć sytuacji w których przedmioty znajdujące się w niewielkiej odległości,
+lecz niedostępne (np. za ścianą w innym pokoju) będą postrzegane te znajdujące się blisko.
 
 ### System poszukiwań
 
